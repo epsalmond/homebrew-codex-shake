@@ -4,12 +4,12 @@
 # Do not hand-edit: this file is overwritten by codex-fork-release CI on
 # every published main-branch release.
 #
-# Source release: local-features-v0.172.0-main-r20261128224301.000000000000297ee8c22fdf2470000000000000010200000001
-# Source commit (short): e8c22fdf2470
+# Source release: local-features-v0.177.4-main-r20261213235717.0000000000002987728cbc9e1064000000000000010c00000001
+# Source commit (short): 728cbc9e1064
 class CodexShake < Formula
   desc "Fork build of Codex CLI from epsalmond/codex, as codex-shake"
   homepage "https://github.com/epsalmond/codex"
-  version "0.172.0.20261128224301.10622.258.1"
+  version "0.177.4.20261213235717.10631.268.1"
   license "Apache-2.0"
 
   livecheck do
@@ -18,8 +18,8 @@ class CodexShake < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.172.0-main-r20261128224301.000000000000297ee8c22fdf2470000000000000010200000001/codex-aarch64-apple-darwin.tar.gz"
-      sha256 "134f8c1df896b07b8e41f534dc30f944f45c8aefa37619001d61e52036bd217c"
+      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.177.4-main-r20261213235717.0000000000002987728cbc9e1064000000000000010c00000001/codex-aarch64-apple-darwin.tar.gz"
+      sha256 "9e40ab53bbed1f72ffa6e2416948f2395ad9935f69684e12cdb120b33d949a85"
     end
     on_intel do
       odie "codex-shake has no x86_64 macOS build"
@@ -28,12 +28,12 @@ class CodexShake < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.172.0-main-r20261128224301.000000000000297ee8c22fdf2470000000000000010200000001/codex-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "26ee176494e7ba9289a0cae3c6a718b419c093d04a20de751473257e920f698e"
+      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.177.4-main-r20261213235717.0000000000002987728cbc9e1064000000000000010c00000001/codex-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "82c19de42161a6676625c8e5108d9b87d350a59d4f41f69c7ce567dad77f6730"
     end
     on_arm do
-      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.172.0-main-r20261128224301.000000000000297ee8c22fdf2470000000000000010200000001/codex-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "527e83ede33e0cd0345ab10238b40e1d9ebf888e4c8df5db8fafc365a94a3307"
+      url "https://github.com/epsalmond/codex/releases/download/local-features-v0.177.4-main-r20261213235717.0000000000002987728cbc9e1064000000000000010c00000001/codex-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "271527dd6179a231c8447f3cca66b99b2511eea3328b77f7602e1a0c5dd7a1cd"
     end
   end
 
